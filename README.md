@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Darlyn! 👩‍💻
 
-<!--
-**darlynriveramarin-lang/darlynriveramarin-lang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Systems Engineering Student | Lifelong Learner
 
-Here are some ideas to get you started:
+- 🎓 Systems Engineering student.
+- 💻 Passionate about programming and technology.
+- 🧠 Always eager to learn and explore new ideas.
+- 🔭 Interested in astronomy, physics, and science.
+- 🎸 Music and guitar enthusiast.
+- ✝️ Following Christ every day.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technologies
+HTML | CSS | JavaScript | Python | Git & GitHub
+
+*"Curiosity drives me to learn; faith guides my journey."*
